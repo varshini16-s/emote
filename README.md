@@ -80,7 +80,7 @@ Think of it as a safe space to express yourself, not a clinical tool.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/emote.git
+git clone https://github.com/varshini16-s/emote.git
 cd emote
 ```
 
